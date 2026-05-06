@@ -1,0 +1,18 @@
+[project]
+name = "modules-bounded-context-task-generation-test"
+version = "1.0.0"
+description = "Clean Architecture boilerplate with FastAPI and PostgreSQL"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.6",
+  "uvicorn[standard]>=0.34.0",
+  "pydantic>=2.10.4",
+  "sqlalchemy>=2.0.36",
+  "psycopg[binary]>=3.2.3"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
